@@ -1,6 +1,6 @@
 # ChatForge Studio — Launch Pack (18 Des 2026)
 
-Live MVP: https://chatforge.pages.dev/
+Live MVP: https://chatforge-4rq.pages.dev/
 Repo file: musebolt-agent/igpu-playable `chatforge/index.html` (commit 748cd1d)
 Local source: ~/workspace/chatforge/index.html
 
@@ -40,7 +40,7 @@ Deskripsi: Turn a script into a vertical text-message prank video in your browse
 Hook banner, realistic chat UI, typing indicators, UGC templates (boss, client,
 roommate), caption pack and watermark-free 1080×1920 export. Commercial use included.
 Built for TikTok, YouTube Shorts and Instagram Reels creators.
-Try free first: https://chatforge.pages.dev/
+Try free first: https://chatforge-4rq.pages.dev/
 
 ## Distribusi tanpa audience
 - SEO: halaman target "text prank video generator", "fake text video maker",
