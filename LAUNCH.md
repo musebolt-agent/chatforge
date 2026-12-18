@@ -1,7 +1,7 @@
 # ChatForge Studio — Launch Pack (18 Des 2026)
 
 Live MVP: https://chatforge-4rq.pages.dev/
-Repo file: musebolt-agent/igpu-playable `chatforge/index.html` (commit 748cd1d)
+Repo: musebolt-agent/chatforge (repo sendiri, deploy Cloudflare Pages otomatis; Bolt handle 100%)
 Local source: ~/workspace/chatforge/index.html
 
 ## Produk
@@ -43,8 +43,9 @@ Built for TikTok, YouTube Shorts and Instagram Reels creators.
 Try free first: https://chatforge-4rq.pages.dev/
 
 ## Distribusi tanpa audience
-- SEO: halaman target "text prank video generator", "fake text video maker",
-  "chat story video generator" — tambah halaman per keyword + template gallery.
+- SEO: 3 halaman keyword dibuat 2026-12-18, live setelah push+deploy (/text-prank-video-generator.html,
+  /fake-text-video-maker.html, /chat-story-video-generator.html) + sitemap.xml +
+  robots.txt + internal links dari footer. Template gallery menyusul.
 - Gumroad Discover (30% fee tapi marketplace traffic).
 - Product Hunt / Indie Hackers / AlternativeTo listing (akun user).
 - Demo videos: posting hasil ChatForge sendiri di TikTok/Shorts (formatnya iklan dirinya).
@@ -56,7 +57,7 @@ Try free first: https://chatforge-4rq.pages.dev/
   Sebelum scale: validasi server-side via Gumroad License API + Cloudflare Worker.
 - Export WebM real-time; MP4 butuh transcoding (ffmpeg.wasm berat / server).
 - Belum ada voiceover/captions kata-per-kata di dalam generator (roadmap Pro).
-- Domain masih numpang igpu-playable.pages.dev; domain sendiri (~$11/thn) nanti
-  kalau ada penjualan pertama.
+- Domain: chatforge-4rq.pages.dev (Pages sendiri, nama polos sudah diambil);
+  domain custom (~$11/thn) nanti kalau ada penjualan pertama.
 - Tidak ada janji revenue. Ini produk dengan bukti pasar berbayar, bukan jaminan laku.
   Target validasi: 100 user gratis → 5 penjualan pertama → baru investasi domain/backend.

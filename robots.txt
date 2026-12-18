@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chatforge-4rq.pages.dev/sitemap.xml
